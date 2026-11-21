@@ -12,7 +12,7 @@ My habit with any result is to try to break it: re-split the data, change one va
 
 <div align="center">
 
-[Portfolio](https://ray021207.github.io) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/reshmapanibhate) &nbsp;·&nbsp; [Sinkronized, live](https://sinkronized.vercel.app) &nbsp;·&nbsp; [Glacious, live](https://glacious.streamlit.app/)
+[Portfolio](https://ray021207.github.io/portfolio_v2/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/reshmapanibhate) &nbsp;·&nbsp; [Sinkronized, live](https://sinkronized.vercel.app) &nbsp;·&nbsp; [Glacious, live](https://glacious.streamlit.app/)
 
 <br>
 
@@ -22,11 +22,11 @@ My habit with any result is to try to break it: re-split the data, change one va
 
 ## Selected work
 
-<a href="https://ray021207.github.io/ray021207/"><img src="assets/explore.svg" alt="Explore the projects interactively on the dashboard" width="100%"></a>
+<a href="https://ray021207.github.io/portfolio_v2/projects/index.html"><img src="assets/explore.svg" alt="Explore projects in the new portfolio" width="100%"></a>
 
 <div align="center">
 
-<sub>Jump straight to a field: &nbsp; <a href="https://ray021207.github.io/ray021207/#health">Health</a> &nbsp;·&nbsp; <a href="https://ray021207.github.io/ray021207/#env">Environment</a> &nbsp;·&nbsp; <a href="https://ray021207.github.io/ray021207/#agents">LLM &amp; agents</a></sub>
+<sub>Jump straight to a field: &nbsp; <a href="https://ray021207.github.io/portfolio_v2/projects/health.html">Health</a> &nbsp;·&nbsp; <a href="https://ray021207.github.io/portfolio_v2/projects/conservation.html">Environment</a> &nbsp;·&nbsp; <a href="https://ray021207.github.io/portfolio_v2/projects/vision.html">LLM &amp; agents</a></sub>
 
 </div>
 
@@ -61,8 +61,8 @@ My habit with any result is to try to break it: re-split the data, change one va
 
 - **[kin&amp;d](https://github.com/ray021207/HacksForHumanity)** · Hacks for Humanity. A parent describes a moment and gets 3 to 5 conversation starters. No chat, by design. `Next.js` `Claude API`
 - **[Clarity](https://github.com/ray021207/Clarity)** · Trust layer that scores every LLM call from 0 to 100 using a multi-agent check. `LangGraph` `FastAPI`
-- **[GraphEQA](https://ray021207.github.io/projects/graph-eqa.html)** · An agent explores a house it has never seen; the baseline was confidently wrong in 59% of runs. `Habitat Sim` `SigLIP2`
-- **[LLM agent evaluation](https://ray021207.github.io/projects/webarena-deontic.html)** · Must / may / must-not rules added to WebArena to measure where GPT-4o breaks them. `WebArena` `GPT-4o`
+- **[GraphEQA](https://ray021207.github.io/portfolio_v2/projects/grapheqa.html)** · An agent explores a house it has never seen; the baseline was confidently wrong in 59% of runs. `Habitat Sim` `SigLIP2`
+- **[LLM agent evaluation](https://ray021207.github.io/portfolio_v2/projects/webarena.html)** · Must / may / must-not rules added to WebArena to measure where GPT-4o breaks them. `WebArena` `GPT-4o`
 
 </details>
 
