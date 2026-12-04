@@ -1,38 +1,37 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Ray (Reshma Panibhate). Software, AI, data and research." width="100%">
+<img src="assets/header.svg" alt="Reshma Panibhate (Ray). AI that sees, reasons, and acts for people and the planet." width="100%">
 
 </div>
+
+<br>
+
+I work where perception meets decision: the moment a model stops describing the world and has to commit. M.S. in Robotics & Autonomous Systems (AI) from Arizona State University, now looking for roles in computer vision, machine learning and perception, with a soft spot for problems in health, conservation and sustainability.
+
+My habit with any result is to try to break it: re-split the data, change one variable at a time, and treat a number that looks too good as a bug until it proves otherwise.
 
 <div align="center">
 
-**[Portfolio](https://ray021207.github.io/portfolio_v2/)** · **[Email](mailto:panibhatereshma@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/reshmapanibhate/)**
+[Portfolio](https://ray021207.github.io/portfolio_v2/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/reshmapanibhate) &nbsp;·&nbsp; [Sinkronized, live](https://sinkronized.vercel.app) &nbsp;·&nbsp; [Glacious, live](https://glacious.streamlit.app/)
 
-[Selected work](#selected-work) · [By the numbers](#by-the-numbers) · [Toolkit](#toolkit) · [Experience](#experience) · [GitHub activity](https://github.com/ray021207?tab=overview#contributions)
+<br>
+
+<img src="assets/stats.svg" alt="174k chest radiographs trained on, 11 projects shipped, 3 hackathon podiums, 1 peer-reviewed paper" width="100%">
 
 </div>
 
-I build software, data tools, and AI systems that help people make decisions or spend less time on repetitive work. My background is in computer vision and robotics, and my projects span full-stack product development, workflow automation, and applied research. I earned my M.S. in Robotics & Autonomous Systems (AI) at Arizona State University.
-
-**Open to roles in software engineering, applied AI and ML, data, automation, and research.** I’m interested in applying those skills across industries, including healthcare, climate and conservation, and business operations.
-
 ## Selected work
 
-| Project | What I built or evaluated |
-| --- | --- |
-| **[Monark Health](#experience)** | A clinic and patient platform with AI-drafted meal and exercise plans that clinicians review. |
-| **[Wayfair workflows](#experience)** | n8n workflows that turn social and brand data into trend reports. |
-| **[Camera trap research](https://github.com/ray021207/Comparitive-Study-for-Native-Invasive-species)** | Compared wildlife classifiers on camera-trap images from an island held out of training. |
+<a href="https://ray021207.github.io/portfolio_v2/projects/index.html"><img src="assets/explore.svg" alt="Explore projects in the new portfolio" width="100%"></a>
 
-**[Explore the full portfolio](https://ray021207.github.io/portfolio_v2/projects/index.html)**
+<div align="center">
 
-| Live demo | What you can explore |
-| --- | --- |
-| [Sinkronized](https://sinkronized.vercel.app) | Map land subsidence in central Arizona with NISAR radar data. |
-| [Glacious](https://glacious.streamlit.app/) | Explore satellite climate data for the Alps. |
+<sub>Jump straight to a field: &nbsp; <a href="https://ray021207.github.io/portfolio_v2/projects/health.html">Health</a> &nbsp;·&nbsp; <a href="https://ray021207.github.io/portfolio_v2/projects/conservation.html">Environment</a> &nbsp;·&nbsp; <a href="https://ray021207.github.io/portfolio_v2/projects/vision.html">LLM &amp; agents</a></sub>
 
-<details>
-<summary><b>Health &amp; medical AI</b></summary>
+</div>
+
+<details open>
+<summary><b>Health &amp; medical AI</b> &nbsp;·&nbsp; RecoveryIQ, CheXpert, athlete injury risk, medical imaging</summary>
 
 <br>
 
@@ -44,7 +43,7 @@ I build software, data tools, and AI systems that help people make decisions or 
 </details>
 
 <details>
-<summary><b>Environment &amp; sustainability</b></summary>
+<summary><b>Environment &amp; sustainability</b> &nbsp;·&nbsp; Sinkronized, Glacious, WasteWise, native vs invasive species</summary>
 
 <br>
 
@@ -56,21 +55,14 @@ I build software, data tools, and AI systems that help people make decisions or 
 </details>
 
 <details>
-<summary><b>LLM &amp; agent products</b></summary>
+<summary><b>LLM &amp; agent products</b> &nbsp;·&nbsp; kin&amp;d, Clarity, GraphEQA, LLM agent evaluation</summary>
 
 <br>
 
 - **[kin&amp;d](https://github.com/ray021207/HacksForHumanity)** · Hacks for Humanity. A parent describes a moment and gets 3 to 5 conversation starters. No chat, by design. `Next.js` `Claude API`
 - **[Clarity](https://github.com/ray021207/Clarity)** · Trust layer that scores every LLM call from 0 to 100 using a multi-agent check. `LangGraph` `FastAPI`
+- **[GraphEQA](https://ray021207.github.io/portfolio_v2/projects/grapheqa.html)** · An agent explores a house it has never seen; the baseline was confidently wrong in 59% of runs. `Habitat Sim` `SigLIP2`
 - **[LLM agent evaluation](https://ray021207.github.io/portfolio_v2/projects/webarena.html)** · Must / may / must-not rules added to WebArena to measure where GPT-4o breaks them. `WebArena` `GPT-4o`
-
-</details>
-
-<details>
-<summary><b>Robotics &amp; embodied AI</b></summary>
-
-- **[GraphEQA](https://ray021207.github.io/portfolio_v2/projects/grapheqa.html)** · Evaluated an agent that explores unfamiliar homes to answer questions. The baseline answered confidently wrong in 59% of runs. `Habitat Sim` `SigLIP2`
-- **TurtleBot in Gazebo** · Tested A*-progress reward shaping and measured about 20% better path efficiency.
 
 </details>
 
@@ -86,18 +78,18 @@ I build software, data tools, and AI systems that help people make decisions or 
 
 </div>
 
-## Toolkit
+## Toolkit and timeline
 
-| Build | Model | Automate |
-| --- | --- | --- |
-| TypeScript · React · Next.js | Python · PyTorch · OpenCV | n8n · Claude API |
-| Node.js · FastAPI · PostgreSQL | SQL · Plotly · Streamlit | LangGraph · REST APIs |
+<div align="center">
 
-## Experience
+<img src="assets/toolkit.svg" alt="Toolkit by domain: computer vision, ML and AI, robotics, infrastructure, research" width="100%">
 
-| Organization | Role or focus |
-| --- | --- |
-| **Arizona State University / Adidas** | Computer vision research and eye tracking for footwear design. |
-| **MindSigns** | EEG concussion research with rugby and soccer athletes. |
-| **Monark Health** | Full-stack AI engineering for a clinic and patient portal. |
-| **Wayfair externship** | Workflow automation and trend reporting with n8n. |
+<br><br>
+
+<img src="assets/timeline.svg" alt="Project timeline, January 2025 to November 2026" width="100%">
+
+<br><br>
+
+<img src="assets/footer.svg" alt="Open to perception, computer vision and ML roles. Tempe, Arizona." width="100%">
+
+</div>
