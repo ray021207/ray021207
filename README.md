@@ -8,7 +8,7 @@
 
 **[Portfolio](https://ray021207.github.io/portfolio_v2/)** · **[Email](mailto:panibhatereshma@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/reshmapanibhate/)**
 
-[Selected work](#selected-work) · [By the numbers](#by-the-numbers) · [Toolkit](#toolkit) · [Timeline](#timeline) · [GitHub activity](https://github.com/ray021207?tab=overview#contributions)
+[Selected work](#selected-work) · [By the numbers](#by-the-numbers) · [Toolkit](#toolkit) · [Experience](#experience) · [GitHub activity](https://github.com/ray021207?tab=overview#contributions)
 
 </div>
 
@@ -18,9 +18,11 @@ I build software, data tools, and AI systems that help people make decisions or 
 
 ## Selected work
 
-| Monark Health | Wayfair workflows | Camera trap research |
-| --- | --- | --- |
-| Built a full-stack patient portal and clinician-reviewed AI planning tools. | Built n8n workflows for social and brand trend reporting. | Evaluated wildlife classifiers on camera traps from an unseen island. [Repository](https://github.com/ray021207/Comparitive-Study-for-Native-Invasive-species) |
+| Project | What I built or evaluated |
+| --- | --- |
+| **[Monark Health](#experience)** | A clinic and patient platform with AI-drafted meal and exercise plans that clinicians review. |
+| **[Wayfair workflows](#experience)** | n8n workflows that turn social and brand data into trend reports. |
+| **[Camera trap research](https://github.com/ray021207/Comparitive-Study-for-Native-Invasive-species)** | Compared wildlife classifiers on camera-trap images from an island held out of training. |
 
 **[Explore the full portfolio](https://ray021207.github.io/portfolio_v2/projects/index.html)**
 
@@ -28,15 +30,6 @@ I build software, data tools, and AI systems that help people make decisions or 
 | --- | --- |
 | [Sinkronized](https://sinkronized.vercel.app) | Map land subsidence in central Arizona with NISAR radar data. |
 | [Glacious](https://glacious.streamlit.app/) | Explore satellite climate data for the Alps. |
-
-<details open>
-<summary><b>Software, data &amp; workflow automation</b></summary>
-
-- **Monark Health** · Built a full-stack health tracker with a patient portal and clinician-reviewed AI drafts for meal and exercise plans.
-- **Wayfair externship** · Built n8n workflows that turned social and brand data into trend reports.
-- **[Clarity](https://github.com/ray021207/Clarity)** · Built with FastAPI and LangGraph to evaluate LLM responses.
-
-</details>
 
 <details>
 <summary><b>Health &amp; medical AI</b></summary>
@@ -95,21 +88,16 @@ I build software, data tools, and AI systems that help people make decisions or 
 
 ## Toolkit
 
-| Applications | Models & data | Workflows |
+| Build | Model | Automate |
 | --- | --- | --- |
-| TypeScript · React · Next.js | Python · PyTorch · SQL | n8n · Claude API |
-| Node.js · FastAPI · PostgreSQL | OpenCV · Plotly · Streamlit | LangGraph · REST APIs |
+| TypeScript · React · Next.js | Python · PyTorch · OpenCV | n8n · Claude API |
+| Node.js · FastAPI · PostgreSQL | SQL · Plotly · Streamlit | LangGraph · REST APIs |
 
-## Timeline
+## Experience
 
-<img src="assets/studio-timeline.svg" width="100%" alt="Career timeline: ASU and Adidas, then MindSigns, Monark Health, and the Wayfair externship.">
-
-<details>
-<summary>Timeline details</summary>
-
-1. **ASU / Adidas** · Eye-tracking research on how people visually engage with footwear designs.
-2. **MindSigns** · EEG concussion research with rugby and soccer athletes.
-3. **Monark Health** · Full-stack development for a clinic and patient portal.
-4. **Wayfair externship** · n8n workflows for trend reporting.
- 
-</details>
+| Organization | Role or focus |
+| --- | --- |
+| **Arizona State University / Adidas** | Computer vision research and eye tracking for footwear design. |
+| **MindSigns** | EEG concussion research with rugby and soccer athletes. |
+| **Monark Health** | Full-stack AI engineering for a clinic and patient portal. |
+| **Wayfair externship** | Workflow automation and trend reporting with n8n. |
