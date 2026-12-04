@@ -1,10 +1,16 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Reshma Panibhate (Ray). AI that sees, reasons, and acts for people and the planet." width="100%">
+<img src="assets/header.svg" alt="Reshma Panibhate (Ray). Computer vision, robotics and applied AI." width="100%">
 
 </div>
 
-<br>
+<div align="center">
+
+**[Portfolio](https://ray021207.github.io/portfolio_v2/)** · **[Email](mailto:panibhatereshma@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/reshmapanibhate/)**
+
+[Selected work](#selected-work) · [By the numbers](#by-the-numbers) · [Toolkit and timeline](#toolkit-and-timeline) · [GitHub activity](https://github.com/ray021207?tab=overview#contributions)
+
+</div>
 
 I work where perception meets decision: the moment a model stops describing the world and has to commit. M.S. in Robotics & Autonomous Systems (AI) from Arizona State University, now looking for roles in computer vision, machine learning and perception, with a soft spot for problems in health, conservation and sustainability.
 
@@ -12,26 +18,23 @@ My habit with any result is to try to break it: re-split the data, change one va
 
 <div align="center">
 
-[Portfolio](https://ray021207.github.io/portfolio_v2/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/reshmapanibhate) &nbsp;·&nbsp; [Sinkronized, live](https://sinkronized.vercel.app) &nbsp;·&nbsp; [Glacious, live](https://glacious.streamlit.app/)
-
-<br>
-
 <img src="assets/stats.svg" alt="174k chest radiographs trained on, 11 projects shipped, 3 hackathon podiums, 1 peer-reviewed paper" width="100%">
 
 </div>
 
 ## Selected work
 
-<a href="https://ray021207.github.io/portfolio_v2/projects/index.html"><img src="assets/explore.svg" alt="Explore projects in the new portfolio" width="100%"></a>
+**[Explore the full portfolio](https://ray021207.github.io/portfolio_v2/projects/index.html)**
 
-<div align="center">
+| Live demo | What you can explore |
+| --- | --- |
+| [Sinkronized](https://sinkronized.vercel.app) | Map land subsidence in central Arizona with NISAR radar data. |
+| [Glacious](https://glacious.streamlit.app/) | Explore satellite climate data for the Alps. |
 
-<sub>Jump straight to a field: &nbsp; <a href="https://ray021207.github.io/portfolio_v2/projects/health.html">Health</a> &nbsp;·&nbsp; <a href="https://ray021207.github.io/portfolio_v2/projects/conservation.html">Environment</a> &nbsp;·&nbsp; <a href="https://ray021207.github.io/portfolio_v2/projects/vision.html">LLM &amp; agents</a></sub>
+Expand a project area below to see the projects and source code.
 
-</div>
-
-<details open>
-<summary><b>Health &amp; medical AI</b> &nbsp;·&nbsp; RecoveryIQ, CheXpert, athlete injury risk, medical imaging</summary>
+<details>
+<summary><b>Health &amp; medical AI</b></summary>
 
 <br>
 
@@ -43,7 +46,7 @@ My habit with any result is to try to break it: re-split the data, change one va
 </details>
 
 <details>
-<summary><b>Environment &amp; sustainability</b> &nbsp;·&nbsp; Sinkronized, Glacious, WasteWise, native vs invasive species</summary>
+<summary><b>Environment &amp; sustainability</b></summary>
 
 <br>
 
@@ -55,7 +58,7 @@ My habit with any result is to try to break it: re-split the data, change one va
 </details>
 
 <details>
-<summary><b>LLM &amp; agent products</b> &nbsp;·&nbsp; kin&amp;d, Clarity, GraphEQA, LLM agent evaluation</summary>
+<summary><b>LLM &amp; agent products</b></summary>
 
 <br>
 
