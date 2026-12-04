@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Reshma Panibhate (Ray). Computer vision, robotics and applied AI." width="100%">
+<img src="assets/header.svg" alt="Ray (Reshma Panibhate). Software, applied AI and research." width="100%">
 
 </div>
 
@@ -12,9 +12,9 @@
 
 </div>
 
-I work where perception meets decision: the moment a model stops describing the world and has to commit. M.S. in Robotics & Autonomous Systems (AI) from Arizona State University, now looking for roles in computer vision, machine learning and perception, with a soft spot for problems in health, conservation and sustainability.
+I build software, data tools, and AI systems that help people make decisions or spend less time on repetitive work. My background is in computer vision and robotics, and my projects span full-stack product development, workflow automation, and applied research. I earned my M.S. in Robotics & Autonomous Systems (AI) at Arizona State University.
 
-My habit with any result is to try to break it: re-split the data, change one variable at a time, and treat a number that looks too good as a bug until it proves otherwise.
+**Open to roles in software engineering, applied AI and ML, data, automation, and research.** I’m interested in applying those skills across industries, including healthcare, climate and conservation, and business operations.
 
 <div align="center">
 
@@ -31,7 +31,14 @@ My habit with any result is to try to break it: re-split the data, change one va
 | [Sinkronized](https://sinkronized.vercel.app) | Map land subsidence in central Arizona with NISAR radar data. |
 | [Glacious](https://glacious.streamlit.app/) | Explore satellite climate data for the Alps. |
 
-Expand a project area below to see the projects and source code.
+<details open>
+<summary><b>Software, data &amp; workflow automation</b></summary>
+
+- **Monark Health** · Built a full-stack health tracker with a patient portal and clinician-reviewed AI drafts for meal and exercise plans.
+- **Wayfair externship** · Built n8n workflows that turned social and brand data into trend reports.
+- **[Clarity](https://github.com/ray021207/Clarity)** · Built with FastAPI and LangGraph to evaluate LLM responses.
+
+</details>
 
 <details>
 <summary><b>Health &amp; medical AI</b></summary>
@@ -64,8 +71,15 @@ Expand a project area below to see the projects and source code.
 
 - **[kin&amp;d](https://github.com/ray021207/HacksForHumanity)** · Hacks for Humanity. A parent describes a moment and gets 3 to 5 conversation starters. No chat, by design. `Next.js` `Claude API`
 - **[Clarity](https://github.com/ray021207/Clarity)** · Trust layer that scores every LLM call from 0 to 100 using a multi-agent check. `LangGraph` `FastAPI`
-- **[GraphEQA](https://ray021207.github.io/portfolio_v2/projects/grapheqa.html)** · An agent explores a house it has never seen; the baseline was confidently wrong in 59% of runs. `Habitat Sim` `SigLIP2`
 - **[LLM agent evaluation](https://ray021207.github.io/portfolio_v2/projects/webarena.html)** · Must / may / must-not rules added to WebArena to measure where GPT-4o breaks them. `WebArena` `GPT-4o`
+
+</details>
+
+<details>
+<summary><b>Robotics &amp; embodied AI</b></summary>
+
+- **[GraphEQA](https://ray021207.github.io/portfolio_v2/projects/grapheqa.html)** · Evaluated an agent that explores unfamiliar homes to answer questions. The baseline answered confidently wrong in 59% of runs. `Habitat Sim` `SigLIP2`
+- **TurtleBot in Gazebo** · Tested A*-progress reward shaping and measured about 20% better path efficiency.
 
 </details>
 
@@ -90,9 +104,5 @@ Expand a project area below to see the projects and source code.
 <br><br>
 
 <img src="assets/timeline.svg" alt="Project timeline, January 2025 to November 2026" width="100%">
-
-<br><br>
-
-<img src="assets/footer.svg" alt="Open to perception, computer vision and ML roles. Tempe, Arizona." width="100%">
 
 </div>
