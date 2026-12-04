@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Ray (Reshma Panibhate). Software, applied AI and research." width="100%">
+<img src="assets/header.svg" alt="Ray (Reshma Panibhate). Software, AI, data and research." width="100%">
 
 </div>
 
@@ -8,7 +8,7 @@
 
 **[Portfolio](https://ray021207.github.io/portfolio_v2/)** · **[Email](mailto:panibhatereshma@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/reshmapanibhate/)**
 
-[Selected work](#selected-work) · [By the numbers](#by-the-numbers) · [Toolkit and timeline](#toolkit-and-timeline) · [GitHub activity](https://github.com/ray021207?tab=overview#contributions)
+[Selected work](#selected-work) · [By the numbers](#by-the-numbers) · [Toolkit](#toolkit) · [Timeline](#timeline) · [GitHub activity](https://github.com/ray021207?tab=overview#contributions)
 
 </div>
 
@@ -16,13 +16,11 @@ I build software, data tools, and AI systems that help people make decisions or 
 
 **Open to roles in software engineering, applied AI and ML, data, automation, and research.** I’m interested in applying those skills across industries, including healthcare, climate and conservation, and business operations.
 
-<div align="center">
-
-<img src="assets/stats.svg" alt="174k chest radiographs trained on, 11 projects shipped, 3 hackathon podiums, 1 peer-reviewed paper" width="100%">
-
-</div>
-
 ## Selected work
+
+| Monark Health | Wayfair workflows | Camera trap research |
+| --- | --- | --- |
+| Built a full-stack patient portal and clinician-reviewed AI planning tools. | Built n8n workflows for social and brand trend reporting. | Evaluated wildlife classifiers on camera traps from an unseen island. [Repository](https://github.com/ray021207/Comparitive-Study-for-Native-Invasive-species) |
 
 **[Explore the full portfolio](https://ray021207.github.io/portfolio_v2/projects/index.html)**
 
@@ -95,14 +93,23 @@ I build software, data tools, and AI systems that help people make decisions or 
 
 </div>
 
-## Toolkit and timeline
+## Toolkit
 
-<div align="center">
+| Applications | Models & data | Workflows |
+| --- | --- | --- |
+| TypeScript · React · Next.js | Python · PyTorch · SQL | n8n · Claude API |
+| Node.js · FastAPI · PostgreSQL | OpenCV · Plotly · Streamlit | LangGraph · REST APIs |
 
-<img src="assets/toolkit.svg" alt="Toolkit by domain: computer vision, ML and AI, robotics, infrastructure, research" width="100%">
+## Timeline
 
-<br><br>
+<img src="assets/studio-timeline.svg" width="100%" alt="Career timeline: ASU and Adidas, then MindSigns, Monark Health, and the Wayfair externship.">
 
-<img src="assets/timeline.svg" alt="Project timeline, January 2025 to November 2026" width="100%">
+<details>
+<summary>Timeline details</summary>
 
-</div>
+1. **ASU / Adidas** · Eye-tracking research on how people visually engage with footwear designs.
+2. **MindSigns** · EEG concussion research with rugby and soccer athletes.
+3. **Monark Health** · Full-stack development for a clinic and patient portal.
+4. **Wayfair externship** · n8n workflows for trend reporting.
+ 
+</details>
